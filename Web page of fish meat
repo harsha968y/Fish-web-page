@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fish Home - Aquarium & Pet Fish Store</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">🐠 Live Fishes</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Aquariums</a></li>
+          <li><a href="#">Fishes</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Your Underwater World Starts Here</h2>
+      <p>Discover stunning aquarium fish and high-quality accessories to build your dream tank.</p>
+      <a href="#" class="btn">Explore Now</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <h2>LIVE FISHES</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://fishykart.in/cdn/shop/products/gold-fish-02_1200x1200.jpg?v=1684308906" alt="Goldfish">
+          <h3>Goldfish</h3>
+          <p>Classic freshwater fish perfect for beginners.</p>
+        </div>
+        <div class="card">
+          <img src="https://fooppers.in/wp-content/uploads/2024/01/1000202109.jpg" alt="Murrel">
+          <h3>Murrel Fish</h3>
+          <p>Colorful and vibrant with elegant fins.</p>
+        </div>
+        <div class="card">
+          <img src="https://5.imimg.com/data5/RE/SI/MY-36282046/seabass-fish-500x500.jpg" alt="Sea Bass">
+          <h3>Sea Bass</h3>
+          <p>Easy-to-care fish with great variety in color.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Fish Home | Designed with ❤️ for aquatic lovers.</p>
+    </div>
+  </footer>
+  <a href="praharshasingle@gmail.com" class="email-link">Contact Us</a>
+  <br />
+  <a href="tel:+919440968586" class="phone-link">Call Us</a>
+
+</body>
+
+</html>
